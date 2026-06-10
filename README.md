@@ -1,5 +1,7 @@
 # ZAP
 
+[![CI](https://github.com/kcolbchain/zap/actions/workflows/ci.yml/badge.svg)](https://github.com/kcolbchain/zap/actions/workflows/ci.yml)
+
 **Z**ero-copy **A**pplication **P**rotocol for Lux.
 
 <p align="center">
